@@ -5,4 +5,4 @@ Welcome to the Onshape Cutlist Generator user manual!
 - [Materials and Stock](https://github.com/aklinker1/onshape-cutlist/wiki/Materials-and-Stock)
 - Fixing Warnings (TODO)
 - Settings (TODO)
-- Example Documents
+- Examples
