@@ -1,5 +1,7 @@
 Onshape Cutlist Generator uses material data added in Onshape to differentiate between different types of wood boards/panels.
 
+## Assigning Materials
+
 > [!WARNING]
 > If a part doesn't have a material assigned to it, it will appear in Onshape Cutlist Generator as "Unknown".
 
