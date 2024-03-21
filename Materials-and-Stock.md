@@ -15,8 +15,6 @@ I was lazy, and didn't write a nice editor for managing stock used in the design
 
 Each item is a board/panel of a specific material, accepting an array of widths, lengths, and thicknesses. Any combinations of those three dimensions are considered available and could be used in the cutlist.
 
-In general, you should only define stock you can purchase.
-
 For example, this represents a 1x2 and 1x3 red oak boards of varying length.
 
 ```yaml
@@ -32,3 +30,4 @@ For example, this represents a 1x2 and 1x3 red oak boards of varying length.
 >[!NOTE]
 > The dimensions are the real dimensions, so instead of a 1x4, you would enter 0.75" x 3.5".
 
+In general, you should only define stock you can purchase.
