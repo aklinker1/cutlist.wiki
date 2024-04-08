@@ -6,3 +6,4 @@ Welcome to the Onshape Cutlist Generator user manual!
 - [Fixing Warnings](https://github.com/aklinker1/onshape-cutlist/wiki/Fixing-Warnings)
 - Settings (TODO)
 - Examples (TODO)
+- [Printing](https://github.com/aklinker1/cutlist/wiki/Printing)
