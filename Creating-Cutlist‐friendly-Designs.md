@@ -28,7 +28,9 @@ You don't have to label the parts like I did in the above screenshots, but notic
 
 If you plan on gluing up multiple boards into a thicker or wider board, don't design it as a single part. Instead, decide on board sizes used in the glue-up ahead of time, and use multiple parts, one for each peice of wood in the glue-up, just like you will in the real world.
 
-TODO: Add example.
+<img width="926" alt="Screenshot 2024-04-07 at 9 25 04 PM" src="https://github.com/aklinker1/cutlist/assets/10101283/121f5c73-9916-467c-94b3-98c6dc125fba">
+
+> https://cad.onshape.com/documents/6bfa3bb66e96f07082fc752f/w/931913c0da8360edfb9e1edf/e/c30ccc03eaf05bc8dad22ede
 
 ## Assemblies
 
