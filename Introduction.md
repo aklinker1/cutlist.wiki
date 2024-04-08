@@ -1,4 +1,4 @@
-Onshape Cutlist Generator is a passion project I built on the weekend. I got frustrated that there wasn't a existing solution for generating optimal board layouts/cutlists for projects designed in Onshape.
+[cutlist.aklinker1.io](https://cutlist.aklinker1.io) is a passion project I built on the weekend. I got frustrated that there wasn't a existing solution for generating optimal board layouts/cutlists for projects designed in Onshape.
 
 It is meant to be an alternative to other popular cutlist websites:
 
@@ -7,7 +7,7 @@ It is meant to be an alternative to other popular cutlist websites:
 - https://cutlistevo.com/
 - ...
 
-Onshape Cutlist Generator is unique because instead of importing or managing a list of parts manually, **the parts are pulled real-time from your design in Onshape**. That means as soon as you change your design, the changes are reflected on your cutlist!
+[cutlist.aklinker1.io](https://cutlist.aklinker1.io) is unique because instead of importing or managing a list of parts manually, **the parts are pulled real-time from your design in Onshape**. That means as soon as you change your design, the changes are reflected on your cutlist!
 
 > The main drawback to this approach is that you need to design your parts and project so that the website can properly load them. More on this in the next section, [Creating Cutlist-friendly Designs](https://github.com/aklinker1/cutlist/wiki/Creating-Cutlist%E2%80%90friendly-Designs).
 
