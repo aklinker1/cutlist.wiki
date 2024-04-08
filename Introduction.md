@@ -19,7 +19,7 @@ To see what the tool looks like, you can use one of my designs:
 
 <img width="400" alt="Screenshot 2024-03-20 at 3 49 35 PM" src="https://github.com/aklinker1/onshape-cutlist/assets/10101283/08fca23e-4301-466f-8141-d1c7deee510b">
 
-Visit <https://cutlist.aklinker1.io> and enter the above URL in the "Assembly URL" text box. Once entered, the a BOM will appear in the bottom left and the board layouts on the right. 
+Visit <https://cutlist.aklinker1.io>, click "+ Add", and enter the above URL in the "Assembly URL" text box. Once entered,a BOM will appear in the bottom left and the board layouts on the right of the project's tab.
 
 <img width="800" alt="Screenshot 2024-03-20 at 3 50 33 PM" src="https://github.com/aklinker1/onshape-cutlist/assets/10101283/b773f5bb-dd10-49c7-a370-82cb1811bc41">
 
